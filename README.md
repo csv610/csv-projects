@@ -2,18 +2,29 @@
 
 A central guide to the public repositories of Chaman Singh Verma (csv610). Entries are ordered alphabetically, irrespective of subject. This catalogue is being expanded incrementally; it is not yet a complete inventory. Descriptions are based on repository documentation, not independent testing. Third-party implementations and ports retain their original attribution.
 
-## Project index
+## Project index — by subject
 
-1. [abel_prize_book](#1-abel_prize_book)
-2. [AIDebator](#2-aidebator)
-3. [ANN](#3-ann)
-4. [ArxivPapers](#4-arxivpapers)
-5. [BairdScienceQA](#5-bairdscienceqa)
-6. [ByzantineLLM](#6-byzantinellm)
-7. [CDT](#7-cdt)
-8. [Cinolib](#8-cinolib)
-9. [CompGeom](#9-compgeom)
-10. [CorkBool](#10-corkbool)
+Project numbers correspond to the alphabetical detailed descriptions below. Categories will expand as more repositories are reviewed.
+
+### Mathematics
+- 1. [abel_prize_book](#1-abel_prize_book)
+
+### Artificial intelligence
+- 2. [AIDebator](#2-aidebator)
+- 6. [ByzantineLLM](#6-byzantinellm)
+
+### Computational geometry and graphics
+- 3. [ANN](#3-ann)
+- 7. [CDT](#7-cdt)
+- 8. [Cinolib](#8-cinolib)
+- 9. [CompGeom](#9-compgeom)
+- 10. [CorkBool](#10-corkbool)
+
+### Research utilities
+- 4. [ArxivPapers](#4-arxivpapers)
+
+### Classification pending
+- 5. [BairdScienceQA](#5-bairdscienceqa)
 
 ## 1. abel_prize_book
 [Repository](https://github.com/csv610/abel_prize_book) | Mathematics education
