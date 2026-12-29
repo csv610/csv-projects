@@ -6,130 +6,130 @@ A central guide to the public repositories of Chaman Singh Verma (csv610).
 
 ## Project index — by subject
 
-Numbers refer to the alphabetical detailed catalogue below.
+Each subject has its own sequential numbering. Links jump to the corresponding entry in the alphabetical detailed catalogue below.
 
 ### Mathematics (11)
 
-- **2.** [abel_prize_book](#2-abel_prize_book)
-- **19.** [EquationExplainer](#19-equationexplainer) — review pending
-- **22.** [field_medals_book](#22-field_medals_book)
-- **26.** [fractal_book](#26-fractal_book)
-- **32.** [hilbert_problems_book](#32-hilbert_problems_book)
-- **55.** [millennium_prize_book](#55-millennium_prize_book)
-- **65.** [poincare_guide](#65-poincare_guide)
-- **70.** [ramanjuan_guide](#70-ramanjuan_guide)
-- **74.** [riemann_guide](#74-riemann_guide)
-- **75.** [Sakuntala150Puzzles](#75-sakuntala150puzzles) — review pending
-- **98.** [wolf_prize_book](#98-wolf_prize_book)
+- **1.** [abel_prize_book](#2-abel_prize_book)
+- **2.** [EquationExplainer](#19-equationexplainer) — review pending
+- **3.** [field_medals_book](#22-field_medals_book)
+- **4.** [fractal_book](#26-fractal_book)
+- **5.** [hilbert_problems_book](#32-hilbert_problems_book)
+- **6.** [millennium_prize_book](#55-millennium_prize_book)
+- **7.** [poincare_guide](#65-poincare_guide)
+- **8.** [ramanjuan_guide](#70-ramanjuan_guide)
+- **9.** [riemann_guide](#74-riemann_guide)
+- **10.** [Sakuntala150Puzzles](#75-sakuntala150puzzles) — review pending
+- **11.** [wolf_prize_book](#98-wolf_prize_book)
 
 ### Artificial intelligence (16)
 
-- **3.** [AIDebator](#3-aidebator)
-- **7.** [ByzantineLLM](#7-byzantinellm)
-- **15.** [Dialectica](#15-dialectica) — review pending
-- **28.** [GemKit](#28-gemkit) — review pending
-- **29.** [generative-ai-by-hand](#29-generative-ai-by-hand) — review pending
-- **33.** [HumanLastExam](#33-humanlastexam) — review pending
-- **45.** [LiteKit](#45-litekit) — review pending
-- **46.** [llm_gre](#46-llm_gre) — review pending
-- **48.** [mcq_generator](#48-mcq_generator) — review pending
-- **59.** [oaitools](#59-oaitools) — review pending
-- **61.** [ORouter](#61-orouter) — review pending
-- **78.** [SophoBench](#78-sophobench) — review pending
-- **79.** [SophoSet](#79-sophoset) — review pending
-- **80.** [SophoSet3](#80-sophoset3) — review pending
-- **84.** [TangleAI](#84-tangleai) — review pending
-- **99.** [YoloLLM](#99-yolollm) — review pending
+- **1.** [AIDebator](#3-aidebator)
+- **2.** [ByzantineLLM](#7-byzantinellm)
+- **3.** [Dialectica](#15-dialectica) — review pending
+- **4.** [GemKit](#28-gemkit) — review pending
+- **5.** [generative-ai-by-hand](#29-generative-ai-by-hand) — review pending
+- **6.** [HumanLastExam](#33-humanlastexam) — review pending
+- **7.** [LiteKit](#45-litekit) — review pending
+- **8.** [llm_gre](#46-llm_gre) — review pending
+- **9.** [mcq_generator](#48-mcq_generator) — review pending
+- **10.** [oaitools](#59-oaitools) — review pending
+- **11.** [ORouter](#61-orouter) — review pending
+- **12.** [SophoBench](#78-sophobench) — review pending
+- **13.** [SophoSet](#79-sophoset) — review pending
+- **14.** [SophoSet3](#80-sophoset3) — review pending
+- **15.** [TangleAI](#84-tangleai) — review pending
+- **16.** [YoloLLM](#99-yolollm) — review pending
 
 ### Medicine and healthcare (4)
 
 - **1.** [3DSlicer](#1-3dslicer) — review pending
-- **49.** [MedKit](#49-medkit) — review pending
-- **50.** [MedRefer](#50-medrefer) — review pending
-- **58.** [NEJM_Challenges](#58-nejm_challenges) — review pending
+- **2.** [MedKit](#49-medkit) — review pending
+- **3.** [MedRefer](#50-medrefer) — review pending
+- **4.** [NEJM_Challenges](#58-nejm_challenges) — review pending
 
 ### Computational geometry and graphics (45)
 
-- **4.** [ANN](#4-ann)
-- **8.** [CDT](#8-cdt)
-- **9.** [Cinolib](#9-cinolib)
-- **10.** [CompGeom](#10-compgeom)
-- **11.** [CorkBool](#11-corkbool)
-- **13.** [DDG](#13-ddg) — review pending
-- **16.** [DigitGeometry](#16-digitgeometry) — review pending
-- **17.** [Easy3D](#17-easy3d) — review pending
-- **18.** [EasyContours](#18-easycontours) — review pending
-- **20.** [Euclid](#20-euclid) — review pending
-- **21.** [FastWinding](#21-fastwinding) — review pending
-- **23.** [FieldMesh](#23-fieldmesh) — review pending
-- **24.** [FieldStrips](#24-fieldstrips) — review pending
-- **27.** [fTetWild](#27-ftetwild) — review pending
-- **30.** [GeoGram](#30-geogram) — review pending
-- **31.** [GeomCentral](#31-geomcentral) — review pending
-- **37.** [InstantMesh](#37-instantmesh) — review pending
-- **38.** [JaalGeometry](#38-jaalgeometry) — review pending
-- **40.** [Karambola](#40-karambola) — review pending
-- **42.** [libdmt](#42-libdmt) — review pending
-- **43.** [LibIGL](#43-libigl) — review pending
-- **44.** [LIM](#44-lim) — review pending
-- **47.** [manifold](#47-manifold) — review pending
-- **51.** [MeshFix3](#51-meshfix3) — review pending
-- **52.** [MeshGeodesic](#52-meshgeodesic) — review pending
-- **53.** [MeshVerify](#53-meshverify) — review pending
-- **54.** [MeshViewer](#54-meshviewer) — review pending
-- **63.** [Pix2Mesh](#63-pix2mesh) — review pending
-- **64.** [PMPLib](#64-pmplib) — review pending
-- **66.** [PoissonSurfer](#66-poissonsurfer) — review pending
-- **67.** [QSlim](#67-qslim) — review pending
-- **68.** [QSplat](#68-qsplat) — review pending
-- **69.** [quant_geom_book](#69-quant_geom_book) — review pending
-- **73.** [RayTracer](#73-raytracer) — review pending
-- **77.** [ShapeOpPlus](#77-shapeopplus) — review pending
-- **82.** [SuggestiveContours](#82-suggestivecontours) — review pending
-- **83.** [SurfRemesh](#83-surfremesh) — review pending
-- **86.** [TetGen](#86-tetgen) — review pending
-- **87.** [TetWild](#87-tetwild) — review pending
-- **88.** [Triangle](#88-triangle) — review pending
-- **89.** [Trilib](#89-trilib) — review pending
-- **90.** [TriMesh3](#90-trimesh3) — review pending
-- **92.** [VecFields](#92-vecfields) — review pending
-- **94.** [VisPrep](#94-visprep) — review pending
-- **95.** [VoroDiag](#95-vorodiag) — review pending
+- **1.** [ANN](#4-ann)
+- **2.** [CDT](#8-cdt)
+- **3.** [Cinolib](#9-cinolib)
+- **4.** [CompGeom](#10-compgeom)
+- **5.** [CorkBool](#11-corkbool)
+- **6.** [DDG](#13-ddg) — review pending
+- **7.** [DigitGeometry](#16-digitgeometry) — review pending
+- **8.** [Easy3D](#17-easy3d) — review pending
+- **9.** [EasyContours](#18-easycontours) — review pending
+- **10.** [Euclid](#20-euclid) — review pending
+- **11.** [FastWinding](#21-fastwinding) — review pending
+- **12.** [FieldMesh](#23-fieldmesh) — review pending
+- **13.** [FieldStrips](#24-fieldstrips) — review pending
+- **14.** [fTetWild](#27-ftetwild) — review pending
+- **15.** [GeoGram](#30-geogram) — review pending
+- **16.** [GeomCentral](#31-geomcentral) — review pending
+- **17.** [InstantMesh](#37-instantmesh) — review pending
+- **18.** [JaalGeometry](#38-jaalgeometry) — review pending
+- **19.** [Karambola](#40-karambola) — review pending
+- **20.** [libdmt](#42-libdmt) — review pending
+- **21.** [LibIGL](#43-libigl) — review pending
+- **22.** [LIM](#44-lim) — review pending
+- **23.** [manifold](#47-manifold) — review pending
+- **24.** [MeshFix3](#51-meshfix3) — review pending
+- **25.** [MeshGeodesic](#52-meshgeodesic) — review pending
+- **26.** [MeshVerify](#53-meshverify) — review pending
+- **27.** [MeshViewer](#54-meshviewer) — review pending
+- **28.** [Pix2Mesh](#63-pix2mesh) — review pending
+- **29.** [PMPLib](#64-pmplib) — review pending
+- **30.** [PoissonSurfer](#66-poissonsurfer) — review pending
+- **31.** [QSlim](#67-qslim) — review pending
+- **32.** [QSplat](#68-qsplat) — review pending
+- **33.** [quant_geom_book](#69-quant_geom_book) — review pending
+- **34.** [RayTracer](#73-raytracer) — review pending
+- **35.** [ShapeOpPlus](#77-shapeopplus) — review pending
+- **36.** [SuggestiveContours](#82-suggestivecontours) — review pending
+- **37.** [SurfRemesh](#83-surfremesh) — review pending
+- **38.** [TetGen](#86-tetgen) — review pending
+- **39.** [TetWild](#87-tetwild) — review pending
+- **40.** [Triangle](#88-triangle) — review pending
+- **41.** [Trilib](#89-trilib) — review pending
+- **42.** [TriMesh3](#90-trimesh3) — review pending
+- **43.** [VecFields](#92-vecfields) — review pending
+- **44.** [VisPrep](#94-visprep) — review pending
+- **45.** [VoroDiag](#95-vorodiag) — review pending
 
 ### Computer science and software (6)
 
-- **12.** [datastruct_book](#12-datastruct_book) — review pending
-- **57.** [NanoGUI](#57-nanogui) — review pending
-- **71.** [random_algo_book](#71-random_algo_book) — review pending
-- **85.** [TelegramInterface](#85-telegraminterface) — review pending
-- **91.** [turing_awards_book](#91-turing_awards_book) — review pending
-- **93.** [VirtualCamera](#93-virtualcamera) — review pending
+- **1.** [datastruct_book](#12-datastruct_book) — review pending
+- **2.** [NanoGUI](#57-nanogui) — review pending
+- **3.** [random_algo_book](#71-random_algo_book) — review pending
+- **4.** [TelegramInterface](#85-telegraminterface) — review pending
+- **5.** [turing_awards_book](#91-turing_awards_book) — review pending
+- **6.** [VirtualCamera](#93-virtualcamera) — review pending
 
 ### Research utilities (5)
 
-- **5.** [ArxivPapers](#5-arxivpapers)
-- **39.** [jaalsearch](#39-jaalsearch) — review pending
-- **60.** [OCRTools](#60-ocrtools) — review pending
-- **62.** [PDFTools](#62-pdftools) — review pending
-- **97.** [wiki-articles](#97-wiki-articles) — review pending
+- **1.** [ArxivPapers](#5-arxivpapers)
+- **2.** [jaalsearch](#39-jaalsearch) — review pending
+- **3.** [OCRTools](#60-ocrtools) — review pending
+- **4.** [PDFTools](#62-pdftools) — review pending
+- **5.** [wiki-articles](#97-wiki-articles) — review pending
 
 ### Image and document utilities (9)
 
-- **25.** [FileRenamer](#25-filerenamer) — review pending
-- **34.** [ImageBlurScore](#34-imageblurscore) — review pending
-- **35.** [ImageCollage](#35-imagecollage) — review pending
-- **36.** [ImageUtils](#36-imageutils) — review pending
-- **41.** [KorniaKit](#41-korniakit) — review pending
-- **56.** [ModifyBG](#56-modifybg) — review pending
-- **72.** [RandomColor](#72-randomcolor) — review pending
-- **76.** [ScreenShot](#76-screenshot) — review pending
-- **96.** [WebShot](#96-webshot) — review pending
+- **1.** [FileRenamer](#25-filerenamer) — review pending
+- **2.** [ImageBlurScore](#34-imageblurscore) — review pending
+- **3.** [ImageCollage](#35-imagecollage) — review pending
+- **4.** [ImageUtils](#36-imageutils) — review pending
+- **5.** [KorniaKit](#41-korniakit) — review pending
+- **6.** [ModifyBG](#56-modifybg) — review pending
+- **7.** [RandomColor](#72-randomcolor) — review pending
+- **8.** [ScreenShot](#76-screenshot) — review pending
+- **9.** [WebShot](#96-webshot) — review pending
 
 ### Classification pending (3)
 
-- **6.** [BairdScienceQA](#6-bairdscienceqa)
-- **14.** [deep_ideas_book](#14-deep_ideas_book)
-- **81.** [StoryAnalysis](#81-storyanalysis)
+- **1.** [BairdScienceQA](#6-bairdscienceqa)
+- **2.** [deep_ideas_book](#14-deep_ideas_book)
+- **3.** [StoryAnalysis](#81-storyanalysis)
 
 ## Detailed catalogue
 
