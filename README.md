@@ -2,7 +2,7 @@
 
 A central guide to the public repositories of Chaman Singh Verma (csv610).
 
-**Coverage:** 99 public repositories visible in the current inventory; 17 documentation-based overviews. Other entries are indexed for future review. Subject classifications for unreviewed entries are provisional. Private repositories are excluded. Descriptions are not independent testing or validation. Third-party projects retain original attribution.
+**Coverage:** 100 public repositories visible in the current inventory; 17 documentation-based overviews. Other entries are indexed for future review. Subject classifications for unreviewed entries are provisional. Private repositories are excluded. Descriptions are not independent testing or validation. Third-party projects retain original attribution.
 
 ## Project index — by subject
 
@@ -20,7 +20,7 @@ Each subject has its own sequential numbering. Links jump to the corresponding e
 - **8.** [ramanjuan_guide](#70-ramanjuan_guide)
 - **9.** [riemann_guide](#74-riemann_guide)
 - **10.** [Sakuntala150Puzzles](#75-sakuntala150puzzles) — review pending
-- **11.** [wolf_prize_book](#98-wolf_prize_book)
+- **11.** [wolf_prize_book](#99-wolf_prize_book)
 
 ### Artificial intelligence (16)
 
@@ -39,14 +39,15 @@ Each subject has its own sequential numbering. Links jump to the corresponding e
 - **13.** [SophoSet](#79-sophoset) — review pending
 - **14.** [SophoSet3](#80-sophoset3) — review pending
 - **15.** [TangleAI](#84-tangleai) — review pending
-- **16.** [YoloLLM](#99-yolollm) — review pending
+- **16.** [YoloLLM](#100-yolollm) — review pending
 
-### Medicine and healthcare (4)
+### Medicine and healthcare (5)
 
 - **1.** [3DSlicer](#1-3dslicer) — review pending
 - **2.** [MedKit](#49-medkit) — review pending
 - **3.** [MedRefer](#50-medrefer) — review pending
 - **4.** [NEJM_Challenges](#58-nejm_challenges) — review pending
+- **5.** [who_essentials](#97-who_essentials) — empty repository
 
 ### Computational geometry and graphics (45)
 
@@ -111,7 +112,7 @@ Each subject has its own sequential numbering. Links jump to the corresponding e
 - **2.** [jaalsearch](#39-jaalsearch) — review pending
 - **3.** [OCRTools](#60-ocrtools) — review pending
 - **4.** [PDFTools](#62-pdftools) — review pending
-- **5.** [wiki-articles](#97-wiki-articles) — review pending
+- **5.** [wiki-articles](#98-wiki-articles) — review pending
 
 ### Image and document utilities (9)
 
@@ -749,19 +750,25 @@ Documentation review pending. Objectives, capabilities, strengths, limitations a
 
 Documentation review pending. Objectives, capabilities, strengths, limitations and audience have not yet been verified.
 
-### 97. wiki-articles
+### 97. who_essentials
+
+[Repository](https://github.com/csv610/who_essentials) | Medicine and healthcare (provisional)
+
+The public repository is currently empty. Its objectives, capabilities, strengths and intended audience cannot yet be established from documentation.
+
+### 98. wiki-articles
 
 [Repository](https://github.com/csv610/wiki-articles)
 
 Documentation review pending. Objectives, capabilities, strengths, limitations and audience have not yet been verified.
 
-### 98. wolf_prize_book
+### 99. wolf_prize_book
 
 [Repository](https://github.com/csv610/wolf_prize_book) | Mathematics
 
 Survey of Wolf Prize mathematics laureates from 1978–2024. **Strengths:** Biographies, exposition and exercises. **Limitations:** Coverage ends in 2024; claims need independent review. **Audience:** Mathematics students and science writers.
 
-### 99. YoloLLM
+### 100. YoloLLM
 
 [Repository](https://github.com/csv610/YoloLLM)
 
