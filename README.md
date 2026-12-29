@@ -4,9 +4,18 @@ A central guide to the public repositories of Chaman Singh Verma (csv610). Entri
 
 ## Project index
 
-[Abel Prize Book](#abel_prize_book) · [AIDebator](#aidebator) · [ANN](#ann) · [ArxivPapers](#arxivpapers) · [BairdScienceQA](#bairdscienceqa) · [ByzantineLLM](#byzantinellm) · [CDT](#cdt) · [Cinolib](#cinolib) · [CompGeom](#compgeom) · [CorkBool](#corkbool)
+1. [abel_prize_book](#1-abel_prize_book)
+2. [AIDebator](#2-aidebator)
+3. [ANN](#3-ann)
+4. [ArxivPapers](#4-arxivpapers)
+5. [BairdScienceQA](#5-bairdscienceqa)
+6. [ByzantineLLM](#6-byzantinellm)
+7. [CDT](#7-cdt)
+8. [Cinolib](#8-cinolib)
+9. [CompGeom](#9-compgeom)
+10. [CorkBool](#10-corkbool)
 
-## abel_prize_book
+## 1. abel_prize_book
 [Repository](https://github.com/csv610/abel_prize_book) | Mathematics education
 
 A guide to Abel Prize laureates and their mathematical breakthroughs, covering 2003–2024 according to the README. Includes biographies, accessible explanations, applications, research questions and exercises.
@@ -15,7 +24,7 @@ A guide to Abel Prize laureates and their mathematical breakthroughs, covering 2
 
 ![Book cover](https://raw.githubusercontent.com/csv610/abel_prize_book/main/frontcover.png)
 
-## AIDebator
+## 2. AIDebator
 [Repository](https://github.com/csv610/AIDebator) | AI research
 
 Orchestrates multi-round debates among language models with organizer, supporter, opposer and judge roles, using LiteLLM for provider integration.
@@ -32,26 +41,26 @@ flowchart LR
  E --> F[Debate evaluation]
 ```
 
-## ANN
+## 3. ANN
 [Repository](https://github.com/csv610/ANN) | Computational geometry
 
 Modernized C++ port of the approximate nearest-neighbor library originally developed by Sunil Arya and David Mount.
 
 **Strengths:** RAII wrapper, dimensional type safety and documented memory-management fixes. **Limitations:** Approximate queries need not return exact neighbors; performance and safety claims have not been independently tested here. **Audience:** Spatial computing and C++ developers.
 
-## ArxivPapers
+## 4. ArxivPapers
 [Repository](https://github.com/csv610/ArxivPapers) | Research utilities
 
 Python library for searching arXiv, retrieving metadata and downloading PDFs.
 
 **Strengths:** Batch operations, validation, retries, logging and documented unit tests. **Limitations:** Depends on arXiv availability and rate limits; does not establish scientific validity of retrieved papers. **Audience:** Researchers and automation developers.
 
-## BairdScienceQA
+## 5. BairdScienceQA
 [Repository](https://github.com/csv610/BairdScienceQA)
 
 Documentation review pending: README.md was not accessible. Purpose, strengths, limitations and audience remain unverified.
 
-## ByzantineLLM
+## 6. ByzantineLLM
 [Repository](https://github.com/csv610/ByzantineLLM) | AI research
 
 Experimental blind-consensus framework in which LLM participants independently propose answers and rank anonymized responses for final evaluation.
@@ -66,7 +75,7 @@ flowchart LR
  R --> J[Final evaluation]
 ```
 
-## CDT
+## 7. CDT
 [Repository](https://github.com/csv610/CDT) | Geometry processing
 
 Implementation of constrained Delaunay tetrahedrization based on research by L. Diazzi, D. Panozzo, A. Vaxman and M. Attene.
@@ -75,21 +84,21 @@ Implementation of constrained Delaunay tetrahedrization based on research by L. 
 
 ![Tetrahedrization example](https://raw.githubusercontent.com/csv610/CDT/main/teaser_img.png)
 
-## Cinolib
+## 8. Cinolib
 [Repository](https://github.com/csv610/Cinolib) | Geometry processing
 
 Modernized distribution of Marco Livesu's C++ polygonal and polyhedral mesh processing library.
 
 **Strengths:** Unified mesh abstractions, top-level CMake build and documented headless testing infrastructure. **Limitations:** Requires C++ development environment; platform compatibility and test results not independently verified. **Audience:** Geometry researchers and engineers.
 
-## CompGeom
+## 9. CompGeom
 [Repository](https://github.com/csv610/CompGeom) | Computational geometry
 
 Python library and command-line suite covering geometric primitives, polygon algorithms, spatial analysis and mesh processing.
 
 **Strengths:** Broad coverage spanning geometric predicates, convex hulls, triangulation and mesh topology. **Limitations:** Numerical robustness and performance across arbitrary inputs have not been independently established. **Audience:** Students, researchers and geometry developers.
 
-## CorkBool
+## 10. CorkBool
 [Repository](https://github.com/csv610/CorkBool) | Geometry processing
 
 C++20 triangle-mesh Boolean operations using GMP-based exact arithmetic.
